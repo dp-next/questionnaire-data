@@ -1653,7 +1653,7 @@ wheels = [
 
 [[package]]
 name = "pytask"
-version = "0.7.0"
+version = "0.7.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
@@ -1667,9 +1667,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "universal-pathlib" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1c/3e/feb1c574c3634c411082ddc4a9c9c69e42f91619617cbb1e16c67458d870/pytask-0.7.0.tar.gz", hash = "sha256:4a9cf5452d8b50d92a3d429d9eb815688e89e21fb83de19012c90c7f019b661a", size = 125137, upload-time = "2026-11-22T14:42:27.044Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c3/74/0d28cbaa878b4d2558d2c29a98a6da64c1e94da2c772d1cf9f731fa1b9b2/pytask-0.7.1.tar.gz", hash = "sha256:ded0f28062d5f63490d0a8fa65ddf64dd198b7bdd55cbd26b1a80ca48d1cdc9d", size = 130794, upload-time = "2026-12-26T22:24:29.535Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2d/e1/356cdba9e7e97c543dc722cafe75369475385f2d9bf70b30d92be605981b/pytask-0.7.0-py3-none-any.whl", hash = "sha256:af4234c934f3b2ba998787f5d6037d38a63856d444102fe57a6b96f651c6e36e", size = 159992, upload-time = "2026-11-22T14:42:25.974Z" },
+    { url = "https://files.pythonhosted.org/packages/45/a3/8e1271d9d4618a963b169f20659a7e62c20682f6907e90a74b48a5199a15/pytask-0.7.1-py3-none-any.whl", hash = "sha256:d44ff7b673598ec19bb0a97840bfa5d231e2d3e5813a8422689946e2852321d0", size = 166579, upload-time = "2026-12-26T22:24:28.454Z" },
 ]
 
 [[package]]
